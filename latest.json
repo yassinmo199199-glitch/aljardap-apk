@@ -1,9 +1,9 @@
 {
-    "versionCode":  58,
-    "versionName":  "1.55",
+    "versionCode":  59,
+    "versionName":  "1.56",
     "fileName":  "app-release.apk",
     "url":  "https://raw.githubusercontent.com/yassinmo199199-glitch/aljardap-apk/main/app-release.apk",
-    "sha256":  "f8713d7e43e66f8c88102062455ed194631794991504037763e1606033cd54db",
+    "sha256":  "3b41a7eae6b22d1dbebaee4b9168f46997d5eee8b8f90cc13aa17bd6739128b1",
     "size":  24486017,
-    "publishedAt":  "2026-12-05T21:42:33Z"
+    "publishedAt":  "2026-12-24T01:19:21Z"
 }
